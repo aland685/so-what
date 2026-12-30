@@ -1,0 +1,9 @@
+/target
+*.exe
+*.o
+*.tmp
+finder.db
+config.json
+Excluded.txt
+.DS_Store
+Thumbs.db
